@@ -1,0 +1,72 @@
+message_task:
+  description: >
+    Generate personalized messages using the leads provided by the research task.
+
+    Leads data:
+    {research_task.output}
+
+    Sender details:
+    Name: {sender_name}
+    Role: {sender_role}
+    Context: {sender_context}
+
+    Ensure each message is short, friendly, and tailored.
+
+    Instructions:
+    - One message per lead
+    - Use the name and company
+    - Keep message under 3 lines
+    - Do not invent new leads
+
+  expected_output: >
+    Custom message for each lead.
+  agent: message_agent
+  output_file: output/messages.md
+
+research_task:
+  description: >
+    Use the search tool to find {num_leads} real professionals in {niche} domain in {location}.
+
+    Search queries like:
+    - "{niche} professionals in {location} LinkedIn"
+    - "{niche} leaders {location} LinkedIn profiles"
+
+    Extract:
+    - name
+    - role
+    - company
+    - linkedin_url
+
+    Only include real profiles. Do not invent data.
+
+  expected_output: >
+    Return ONLY a valid JSON array.
+
+    Format:
+    [
+      {
+        "name": "",
+        "role": "",
+        "company": "",
+        "linkedin_url": ""
+      }
+    ]
+
+    Do not include any explanation.
+
+  agent: research_agent
+  output_file: output/research.json
+
+
+send_task:
+  description: >
+    Send personalized messages to the {num_leads} leads.
+
+    Messages:
+    {message_task.output}
+
+    Simulate sending and return confirmation.  
+  expected_output: >
+    Confirmation of messages sent.
+  agent: sender_agent
+  output_file: output/send.md

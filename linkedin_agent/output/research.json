@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Rishad Premji",
+    "role": "Chairman",
+    "company": "Wipro Ltd.",
+    "linkedin_url": "https://in.linkedin.com/in/rishadpremji"
+  },
+  {
+    "name": "Bhavith Shrivastava",
+    "role": "CEO & Co-Founder",
+    "company": "Sama",
+    "linkedin_url": "https://in.linkedin.com/in/bhavithshrivastava"
+  },
+  {
+    "name": "Dilip Ramakrishnan",
+    "role": " Managing Director, Fintech & Financial Services",
+    "company": " Accenture ",
+    "linkedin_url": "https://in.linkedin.com/in/dsramakrishnan"
+  },
+  {
+    "name": "Rohit Kumar Singhal",
+    "role": "Ex-CMO, Ola Cabs ",
+    "company": "",
+    "linkedin_url": "https://in.linkedin.com/in/rohitksinghal123 "
+  },
+  {
+    "name": "Amit Vahi",
+    "role": "CEO & Co-Founder",
+    "company": "Cashfree Payments",
+    "linkedin_url": "https://in.linkedin.com/in/amitvahi"
+  },
+  {
+    "name": "Kunal Shah ",
+    "role": " Founder,Freecharge",
+    "company": "" ,
+    "linkedin_url": "https://in.linkedin.com/in/kunalshahinvests"
+  },
+  {
+    "name": "Ravi Garikipati",
+    "role": "CIO - Fintech, Wipro",
+    "company": "Wipro Ltd.",
+    "linkedin_url": "https://in.linkedin.com/in/ravigarikipati "
+  },
+  {
+    "name": "Sridhar Gunda ",
+    "role" :  " Head of FinTech at IBM ",
+    "company": "" ,
+    "linkedin_url": " https://in.linkedin.com/in/srgun-da"
+  },
+  {
+    "name": "Naveen Sivasubramanian",
+    "role": "GM - Fintech AP,  Wipro",
+    "company": "Wipro Ltd.",
+    "linkedin_url": "https://in.linkedin.com/in/naveensivasu"
+  },
+  {
+    "name": "Munish Varma ",
+    "role" :   "MD for Wipro Fintech",
+    "company": "",
+    "linkedin_url": "https://in.linkedin.com/in/munishvarma "
+  }
+]
